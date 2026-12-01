@@ -1,0 +1,97 @@
+{
+  "hotelInfo": {
+    "name": "Hotel Tubalong Syariah Taliwang",
+    "shortName": "Tubalong Syariah",
+    "tagline": "Kenyamanan Syariah di Jantung Kota Taliwang",
+    "taglineEn": "Syariah Hospitality in the Heart of Taliwang",
+    "address": "Jl. Jend. Sudirman No. 111, Dalam / Kuang, Kec. Taliwang, Kabupaten Sumbawa Barat, Nusa Tenggara Bar. 84455",
+    "coordinates": {
+      "lat": -8.7421603,
+      "lng": 116.8513468
+    },
+    "whatsappNumber": "6282339563667",
+    "whatsappDisplay": "+62 823-3956-3667",
+    "phoneDisplay": "(0372) 8281118",
+    "rating": 4.0,
+    "reviewCount": 222,
+    "totalRooms": 21,
+    "checkInWindow": "13.30 – 22.00 WITA",
+    "checkOutWindow": "12.00 – 12.30 WITA",
+    "syariahPolicy": "Pasangan yang menginap wajib menunjukkan buku nikah / identitas pernikahan yang sah saat check-in.",
+    "syariahPolicyEn": "Married couples are required to present a valid marriage certificate (Buku Nikah) upon check-in."
+  },
+  "rooms": [
+    {
+      "id": "standard-single",
+      "name": "Standard Single",
+      "subtitle": "Ideal untuk Perjalanan Bisnis & Tamu Solo",
+      "subtitleEn": "Ideal for Business & Solo Travelers",
+      "description": "Kamar nyaman dan tenang dengan ranjang Single/Queen ergonomis, pencahayaan hangat, serta akses cepat ke area parkir dan lobi. Cocok untuk tamu dinas maupun persinggahan di Taliwang.",
+      "pricePerNight": 275000,
+      "otaPricePerNight": 325000,
+      "maxAdults": 2,
+      "maxChildren": 1,
+      "bedType": "1 Double / Queen Bed",
+      "roomSize": "18 m²",
+      "availableUnits": 8,
+      "image": "/images/room-single.jpg",
+      "badge": "Lebih Hemat Pesan Langsung",
+      "facilities": [
+        "AC Dingin",
+        "Free WiFi",
+        "Hot Shower",
+        "Free Sarapan (Diantar ke Kamar)",
+        "TV & Meja Kerja",
+        "Perlengkapan Sholat"
+      ]
+    },
+    {
+      "id": "standard-twin",
+      "name": "Standard Twin",
+      "subtitle": "Nyaman untuk Rekan Kerja atau Sahabat",
+      "subtitleEn": "Comfortable for Colleagues or Friends",
+      "description": "Dilengkapi dua tempat tidur terpisah yang rapi dan bersih dengan linen katun lembut. Memberikan ruang gerak leluasa, kamar mandi air hangat, serta layanan sarapan langsung ke kamar.",
+      "pricePerNight": 325000,
+      "otaPricePerNight": 385000,
+      "maxAdults": 2,
+      "maxChildren": 1,
+      "bedType": "2 Single Beds",
+      "roomSize": "20 m²",
+      "availableUnits": 8,
+      "image": "/images/room-twin.jpg",
+      "badge": "Best Direct Rate",
+      "facilities": [
+        "AC Dingin",
+        "Free WiFi",
+        "Hot Shower",
+        "Free Sarapan (Diantar ke Kamar)",
+        "2 Tempat Tidur Terpisah",
+        "Perlengkapan Sholat"
+      ]
+    },
+    {
+      "id": "deluxe-family",
+      "name": "Deluxe Family",
+      "subtitle": "Ruang Luas untuk Keluarga Muslim",
+      "subtitleEn": "Spacious Comfort for Families",
+      "description": "Pilihan kamar terluas dengan tata ruang lega untuk keluarga. Dilengkapi area duduk santai, kamar mandi luas dengan water heater, serta opsi aksesibel ramah disabilitas di lantai dasar.",
+      "pricePerNight": 450000,
+      "otaPricePerNight": 530000,
+      "maxAdults": 4,
+      "maxChildren": 2,
+      "bedType": "1 King Bed + 1 Single Bed",
+      "roomSize": "28 m²",
+      "availableUnits": 5,
+      "image": "/images/room-deluxe.jpg",
+      "badge": "Pilihan Keluarga • Best Direct Rate",
+      "facilities": [
+        "AC Dingin",
+        "Free WiFi",
+        "Hot Shower",
+        "Free Sarapan (Diantar ke Kamar)",
+        "Opsi Lantai Bawah / Aksesibel",
+        "Perlengkapan Sholat & Area Duduk"
+      ]
+    }
+  ]
+}
